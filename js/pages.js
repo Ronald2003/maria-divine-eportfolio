@@ -238,7 +238,7 @@ export function renderHomePage() {
   const noteSec = el('section', 'mono-section');
   const disclaimerBox = el('aside', 'disclaimer-note');
   const noteHead = el('div', 'disclaimer-note__head');
-  noteHead.append(createLeafIcon(15), el('span', 'mono-meta', 'A NOTE ON MEDIA'));
+  noteHead.append(createLeafIcon(16), el('span', 'mono-meta', 'IMPORTANT DISCLAIMER · A NOTE ON MEDIA'));
   disclaimerBox.append(noteHead, el('p', 'disclaimer-note__copy', PROFILE.disclaimer));
   noteSec.appendChild(disclaimerBox);
   view.appendChild(noteSec);

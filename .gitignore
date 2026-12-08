@@ -3,9 +3,9 @@ node_modules/
 Thumbs.db
 *.log
 .vercel/
-Activity/
-Photos/
-portfolio.docx
+/Activity/
+/Photos/
+/portfolio.docx
 /profile.jpg
 /profile2.jpg
 /final profile.jpg

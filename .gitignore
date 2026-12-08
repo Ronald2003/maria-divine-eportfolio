@@ -1,0 +1,11 @@
+node_modules/
+.DS_Store
+Thumbs.db
+*.log
+.vercel/
+Activity/
+Photos/
+portfolio.docx
+/profile.jpg
+/profile2.jpg
+/final profile.jpg

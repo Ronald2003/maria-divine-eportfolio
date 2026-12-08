@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 1400" preserveAspectRatio="xMidYMin slice">
+  <defs>
+    <!-- Seamless vertical meadow-green base (identical top & bottom #CBE694) -->
+    <linearGradient id="lush-base" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#CBE694"/>
+      <stop offset="28%" stop-color="#DCF0B4"/>
+      <stop offset="62%" stop-color="#B9DE72"/>
+      <stop offset="88%" stop-color="#D7ECA9"/>
+      <stop offset="100%" stop-color="#CBE694"/>
+    </linearGradient>
+
+    <linearGradient id="top-lime" x1="0" y1="0" x2="1" y2="0.5">
+      <stop offset="0%" stop-color="#D3EE58"/>
+      <stop offset="55%" stop-color="#A5D82C"/>
+      <stop offset="100%" stop-color="#7EC222"/>
+    </linearGradient>
+
+    <linearGradient id="ivory-ribbon" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#F6FBF0"/>
+      <stop offset="100%" stop-color="#DCEEC7"/>
+    </linearGradient>
+
+    <linearGradient id="deep-canopy" x1="0" y1="0.8" x2="1" y2="0.1">
+      <stop offset="0%" stop-color="#4A901C"/>
+      <stop offset="52%" stop-color="#74B925"/>
+      <stop offset="100%" stop-color="#A6DC38"/>
+    </linearGradient>
+
+    <linearGradient id="mid-canopy" x1="0.1" y1="1" x2="0.9" y2="0">
+      <stop offset="0%" stop-color="#60A420"/>
+      <stop offset="60%" stop-color="#96CF2B"/>
+      <stop offset="100%" stop-color="#C7E852"/>
+    </linearGradient>
+
+    <linearGradient id="aqua-stream" x1="0" y1="0" x2="1" y2="0.3">
+      <stop offset="0%" stop-color="#7AC3CE"/>
+      <stop offset="50%" stop-color="#B0DFE6"/>
+      <stop offset="100%" stop-color="#CDEAE8"/>
+    </linearGradient>
+
+    <linearGradient id="lower-meadow" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#87C43A"/>
+      <stop offset="55%" stop-color="#B2DC60"/>
+      <stop offset="100%" stop-color="#D5EC9E"/>
+    </linearGradient>
+
+    <linearGradient id="tree-grad" x1="0" y1="1" x2="0.6" y2="0">
+      <stop offset="0%" stop-color="#E2F0DA"/>
+      <stop offset="50%" stop-color="#F6FBF2"/>
+      <stop offset="100%" stop-color="#FFFFFF"/>
+    </linearGradient>
+
+    <filter id="paper-shadow" x="-10%" y="-10%" width="120%" height="125%">
+      <feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#193A14" flood-opacity="0.20"/>
+    </filter>
+
+    <filter id="soft-shadow" x="-15%" y="-15%" width="130%" height="135%">
+      <feDropShadow dx="1" dy="3" stdDeviation="4" flood-color="#193A14" flood-opacity="0.16"/>
+    </filter>
+
+    <!-- 5-petal white blossom -->
+    <g id="blossom" filter="url(#soft-shadow)">
+      <circle cx="0" cy="-6" r="4.3" fill="#FFFFFF"/>
+      <circle cx="5.7" cy="-1.8" r="4.3" fill="#FFFFFF"/>
+      <circle cx="3.5" cy="4.9" r="4.3" fill="#FFFFFF"/>
+      <circle cx="-3.5" cy="4.9" r="4.3" fill="#FFFFFF"/>
+      <circle cx="-5.7" cy="-1.8" r="4.3" fill="#FFFFFF"/>
+      <circle cx="0" cy="0" r="2.2" fill="#D5E7BF"/>
+    </g>
+  </defs>
+
+  <!-- Rich green meadow ground -->
+  <rect width="1440" height="1400" fill="url(#lush-base)"/>
+
+  <!-- Upper lime ridge (softly joins seamless #CBE694 at y=0) -->
+  <path d="M -20,40 C 260,12 520,110 860,65 C 1140,28 1310,95 1460,55 L 1460,260 C 1220,315 960,205 640,260 C 360,308 150,245 -20,275 Z"
+        fill="url(#top-lime)" filter="url(#paper-shadow)"/>
+
+  <!-- Slender ivory paper-cut ribbon wave (contrast accent, not dominant white) -->
+  <path d="M -20,175 C 180,225 380,150 610,205 C 830,258 1080,130 1460,115 L 1460,210 C 1140,245 910,365 650,335 C 400,305 220,255 -20,275 Z"
+        fill="url(#ivory-ribbon)" opacity="0.9" filter="url(#paper-shadow)"/>
+
+  <!-- Aqua-sky paper-cut river wave (mid band) -->
+  <path d="M -20,565 C 280,475 560,670 940,615 C 1185,580 1330,455 1460,415 L 1460,725 C 1170,765 830,685 480,730 C 240,760 80,700 -20,680 Z"
+        fill="url(#aqua-stream)" filter="url(#paper-shadow)"/>
+
+  <!-- Main deep green foliage wave -->
+  <path d="M -20,350 C 230,280 470,400 770,295 C 1070,190 1245,120 1460,85 L 1460,445 C 1220,565 940,650 580,620 C 310,595 140,630 -20,600 Z"
+        fill="url(#deep-canopy)" filter="url(#paper-shadow)"/>
+
+  <!-- Brighter mid green canopy lobe -->
+  <path d="M 150,450 C 430,385 710,325 970,235 C 1190,160 1340,140 1460,120 L 1460,390 C 1200,530 910,600 540,565 C 330,545 205,525 150,450 Z"
+        fill="url(#mid-canopy)" opacity="0.92"/>
+
+  <!-- White paper-cut tree on the left -->
+  <g filter="url(#paper-shadow)">
+    <path d="M 180,820 C 206,685 216,565 212,445 C 208,355 158,292 92,248 C 154,272 204,310 226,368 C 232,292 222,222 184,168 C 224,208 246,268 250,348 C 286,298 340,265 412,252 C 348,280 300,320 272,385 C 338,360 416,358 508,385 C 418,380 343,395 286,430 C 353,435 418,448 476,472 C 403,460 336,460 276,478 C 270,598 280,715 314,820 C 265,838 220,838 180,820 Z"
+          fill="url(#tree-grad)"/>
+    <path d="M 90,810 C 116,690 126,575 110,455 C 102,395 62,345 14,310 C 68,332 112,375 128,435 C 143,560 138,690 130,810 Z"
+          fill="url(#tree-grad)"/>
+  </g>
+
+  <!-- Lower rolling meadow hills (y=740..1340) so scrolling stays richly green -->
+  <path d="M -20,805 C 240,750 520,870 840,795 C 1120,730 1310,810 1460,775 L 1460,1115 C 1180,1045 920,1180 560,1110 C 270,1055 95,1125 -20,1085 Z"
+        fill="url(#lower-meadow)" filter="url(#paper-shadow)"/>
+
+  <!-- Lower right deep canopy + aqua ribbon for scroll variety -->
+  <path d="M 420,990 C 680,910 960,840 1210,895 C 1340,922 1410,900 1460,885 L 1460,1245 C 1240,1295 960,1215 680,1270 C 460,1315 240,1265 -20,1310 L -20,1140 C 140,1085 280,1035 420,990 Z"
+        fill="url(#deep-canopy)" opacity="0.82" filter="url(#paper-shadow)"/>
+
+  <path d="M -20,1165 C 260,1110 560,1245 910,1195 C 1165,1158 1330,1215 1460,1185 L 1460,1340 C 1180,1365 860,1320 520,1350 C 240,1372 80,1335 -20,1355 Z"
+        fill="url(#aqua-stream)" opacity="0.72" filter="url(#soft-shadow)"/>
+
+  <!-- Secondary white paper-cut tree on lower right -->
+  <g filter="url(#paper-shadow)">
+    <path d="M 1225,1345 C 1205,1235 1200,1130 1208,1035 C 1165,980 1105,948 1035,938 C 1102,958 1158,992 1192,1048 C 1165,990 1152,930 1162,875 C 1170,922 1188,975 1218,1028 C 1242,975 1280,938 1332,918 C 1288,950 1255,992 1240,1052 C 1295,1032 1355,1030 1415,1050 C 1352,1048 1296,1060 1250,1088 C 1248,1175 1258,1260 1282,1345 Z"
+          fill="url(#tree-grad)"/>
+  </g>
+
+  <!-- Scattered white blossoms across upper & lower canopies -->
+  <g>
+    <use href="#blossom" transform="translate(155,445) scale(1.0)"/>
+    <use href="#blossom" transform="translate(225,405) scale(0.85)"/>
+    <use href="#blossom" transform="translate(310,378) scale(1.15)"/>
+    <use href="#blossom" transform="translate(385,430) scale(0.95)"/>
+    <use href="#blossom" transform="translate(465,375) scale(1.2)"/>
+    <use href="#blossom" transform="translate(525,445) scale(0.8)"/>
+    <use href="#blossom" transform="translate(595,392) scale(1.1)"/>
+    <use href="#blossom" transform="translate(655,345) scale(0.9)"/>
+    <use href="#blossom" transform="translate(715,410) scale(1.25)"/>
+    <use href="#blossom" transform="translate(775,355) scale(0.85)"/>
+    <use href="#blossom" transform="translate(835,310) scale(1.05)"/>
+    <use href="#blossom" transform="translate(885,385) scale(1.15)"/>
+    <use href="#blossom" transform="translate(945,325) scale(0.9)"/>
+    <use href="#blossom" transform="translate(995,265) scale(1.1)"/>
+    <use href="#blossom" transform="translate(1055,340) scale(1.2)"/>
+    <use href="#blossom" transform="translate(1115,275) scale(0.95)"/>
+    <use href="#blossom" transform="translate(1165,220) scale(1.1)"/>
+    <use href="#blossom" transform="translate(1225,285) scale(0.85)"/>
+    <use href="#blossom" transform="translate(1285,215) scale(1.15)"/>
+    <use href="#blossom" transform="translate(1355,175) scale(0.95)"/>
+    <use href="#blossom" transform="translate(1395,245) scale(0.8)"/>
+    <use href="#blossom" transform="translate(1095,415) scale(1.0)"/>
+    <use href="#blossom" transform="translate(925,445) scale(0.75)"/>
+    <use href="#blossom" transform="translate(645,460) scale(0.85)"/>
+    <use href="#blossom" transform="translate(345,495) scale(0.8)"/>
+    <use href="#blossom" transform="translate(125,525) scale(0.9)"/>
+
+    <!-- Lower canopy blossoms -->
+    <use href="#blossom" transform="translate(1080,1010) scale(1.05)"/>
+    <use href="#blossom" transform="translate(1145,965) scale(0.9)"/>
+    <use href="#blossom" transform="translate(1215,1035) scale(1.15)"/>
+    <use href="#blossom" transform="translate(1295,990) scale(0.95)"/>
+    <use href="#blossom" transform="translate(1365,1060) scale(1.1)"/>
+    <use href="#blossom" transform="translate(1015,1085) scale(0.85)"/>
+    <use href="#blossom" transform="translate(885,1025) scale(1.0)"/>
+    <use href="#blossom" transform="translate(735,1085) scale(0.9)"/>
+    <use href="#blossom" transform="translate(565,1045) scale(1.1)"/>
+    <use href="#blossom" transform="translate(390,1105) scale(0.85)"/>
+  </g>
+</svg>

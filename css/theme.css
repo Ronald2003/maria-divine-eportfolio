@@ -1,0 +1,32 @@
+:root {
+  /* Nature Editorial Palette — Meadow Sage, Lush Foliage & Deep Forest */
+  --gallery-white: #EFF7E4;
+  --gallery-whisper: #DCF0C2;
+  --gallery-charcoal: #183220;
+
+  --rule-hairline: rgba(24, 50, 32, 0.22);
+  --rule-black: #183220;
+
+  --ink-primary: #0D1D11;
+  --ink-secondary: #17301D;
+  --ink-muted: #2A4931;
+  --ink-on-black: #EFF7E4;
+
+  --moss: #286A1B;
+  --sage: #A9C934;
+  --clay: #B5653F;
+
+  --font-display: 'Instrument Serif', Georgia, serif;
+  --font-sans: 'Nunito', system-ui, -apple-system, sans-serif;
+  --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+
+  --container-max: 1240px;
+  --radius-none: 0px;
+  --radius-soft: 0px;
+  --radius-pill: 0px;
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+
+  --z-base: 1;
+  --z-header: 100;
+  --z-skip: 200;
+}

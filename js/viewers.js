@@ -139,7 +139,7 @@ function buildCarouselViewer(items, { stageClass = '', thumbClass = '', useDots 
       const tImg = document.createElement('img');
       tImg.src = item.src;
       tImg.alt = '';
-      tImg.loading = 'lazy';
+      tImg.loading = 'eager';
       btn.appendChild(tImg);
       btn.addEventListener('click', () => show(idx));
       thumbs.push(btn);

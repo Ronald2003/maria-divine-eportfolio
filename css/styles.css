@@ -7,6 +7,7 @@
 html {
   scroll-behavior: smooth;
   font-size: 16px;
+  overflow-x: clip;
 }
 
 body {
@@ -347,10 +348,11 @@ a {
 .mono-page-title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(2.5rem, 5.4vw, 4.4rem);
+  font-size: clamp(2.15rem, 5.4vw, 4.4rem);
   font-weight: 400;
   letter-spacing: -0.01em;
   line-height: 1.02;
+  overflow-wrap: break-word;
 }
 
 .mono-page-sub {
@@ -387,11 +389,12 @@ a {
   padding-bottom: 1.4rem;
   border-bottom: 1px solid var(--rule-black);
   font-family: 'Montserrat', sans-serif;
-  font-size: clamp(2.8rem, 7.4vw, 6.4rem);
+  font-size: clamp(2.2rem, 7.4vw, 6.4rem);
   font-weight: 900;
   text-transform: uppercase;
   letter-spacing: -0.045em;
-  line-height: 0.9;
+  line-height: 0.92;
+  overflow-wrap: break-word;
 }
 
 .museum-display-name em {
@@ -737,13 +740,18 @@ a {
 }
 
 /* ---------- Detail Plate & Wall Placard ---------- */
-.detail-top-bar { display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
+.detail-top-bar { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem 1rem; }
 
 .mono-plate-grid {
   display: grid;
   grid-template-columns: minmax(0, 1.45fr) minmax(260px, 0.85fr);
   gap: clamp(2rem, 4vw, 3.5rem);
   align-items: start;
+}
+
+.mono-plate-media {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .mono-wall-placard {
@@ -762,8 +770,8 @@ a {
 .pager-row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 1rem; padding-top: 1.5rem; border-top: 1px solid var(--rule-hairline); }
 
 /* Viewers */
-.media-stack { display: flex; flex-direction: column; gap: 1rem; }
-.viewer-frame { display: flex; flex-direction: column; gap: 0.85rem; }
+.media-stack { display: flex; flex-direction: column; gap: 1rem; min-width: 0; max-width: 100%; }
+.viewer-frame { display: flex; flex-direction: column; gap: 0.85rem; min-width: 0; max-width: 100%; }
 .viewer-stage { position: relative; width: 100%; aspect-ratio: 16 / 10; background: var(--gallery-whisper); overflow: hidden; }
 .viewer-stage--contain { background: var(--gallery-white); border: 1px solid var(--rule-hairline); }
 .viewer-stage--doc { aspect-ratio: 4 / 5; border: 1px solid var(--rule-hairline); background: var(--gallery-white); }
@@ -780,17 +788,17 @@ a {
 .viewer-dots { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.45rem; }
 .viewer-dot { width: 9px; height: 9px; padding: 0; border: 1px solid var(--rule-black); background: transparent; cursor: pointer; }
 .viewer-dot.is-active { background: var(--gallery-charcoal); }
-.viewer-thumbs { display: flex; gap: 0.5rem; overflow-x: auto; padding-bottom: 0.2rem; }
+.viewer-thumbs { display: flex; gap: 0.5rem; overflow-x: auto; max-width: 100%; min-width: 0; padding-bottom: 0.2rem; -webkit-overflow-scrolling: touch; }
 .viewer-thumb { flex: 0 0 auto; width: 72px; height: 52px; padding: 0; border: 2px solid transparent; overflow: hidden; background: var(--gallery-whisper); cursor: pointer; opacity: 0.65; }
 .viewer-thumb--doc { width: 52px; height: 68px; }
 .viewer-thumb img { width: 100%; height: 100%; object-fit: cover; }
 .viewer-thumb.is-active, .viewer-thumb:hover { opacity: 1; border-color: var(--rule-black); }
 .viewer-actions-card { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.8rem; padding: 0.9rem 1.1rem; background: var(--gallery-whisper); }
 .viewer-actions-buttons { display: flex; flex-wrap: wrap; gap: 0.55rem; }
-.drive-card { display: flex; flex-direction: column; gap: 0.8rem; }
-.drive-iframe { width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--rule-hairline); background: var(--gallery-charcoal); }
-.drive-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; }
-.link-showcase { padding: 1.75rem; background: var(--gallery-whisper); display: flex; flex-direction: column; align-items: flex-start; gap: 0.9rem; }
+.drive-card { display: flex; flex-direction: column; gap: 0.85rem; min-width: 0; max-width: 100%; }
+.drive-iframe { display: block; width: 100%; max-width: 100%; aspect-ratio: 16 / 9; border: 1px solid var(--rule-hairline); background: var(--gallery-charcoal); }
+.drive-bar { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.75rem; padding: 0.9rem 1.1rem; background: var(--gallery-whisper); }
+.link-showcase { min-width: 0; max-width: 100%; padding: 1.75rem; background: var(--gallery-whisper); display: flex; flex-direction: column; align-items: flex-start; gap: 0.9rem; }
 .link-showcase .course-title { margin: 0; font-family: var(--font-display); font-size: 1.65rem; font-weight: 400; letter-spacing: -0.01em; }
 .link-showcase__url { margin: 0; padding: 0.55rem 0.75rem; width: 100%; border: 1px solid var(--rule-hairline); background: var(--gallery-white); font-family: var(--font-mono); font-size: 0.78rem; color: var(--ink-muted); word-break: break-all; }
 
@@ -913,7 +921,16 @@ a {
   .mono-monograph-split,
   .mono-plate-grid,
   .mono-author-split {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .museum-col-meta,
+  .museum-col-bio,
+  .mono-meta-col,
+  .mono-body-col,
+  .mono-wall-placard,
+  .mono-author-info {
+    min-width: 0;
   }
 
   .museum-col-photo,
@@ -941,17 +958,30 @@ a {
 
 @media (max-width: 540px) {
   .container { width: min(var(--container-max), calc(100% - 32px)); }
-  .museum-wall { grid-template-columns: 1fr; }
+  .page-main { padding-top: 2rem; padding-bottom: 3rem; }
+  .page-view { gap: 3rem; }
+  .museum-col-photo .profile-leaves { left: -4%; right: -4%; width: 108%; }
+  .museum-wall { grid-template-columns: minmax(0, 1fr); }
   .wall-tile--wide { grid-column: span 1; }
-  .mono-dir-grid { grid-template-columns: 1fr; }
+  .mono-dir-grid { grid-template-columns: minmax(0, 1fr); }
 
   .catalog-row {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
     gap: 0.6rem;
-    padding-block: 1.1rem;
+    padding: 1.1rem 1rem;
+  }
+
+  .catalog-row:hover {
+    padding-inline: 1rem;
   }
 
   .cat-thumb { width: 100%; height: 150px; }
+  .drive-iframe { aspect-ratio: 4 / 3; min-height: 260px; }
+  .drive-bar .btn,
+  .link-showcase .btn { width: 100%; }
+  .link-showcase { padding: 1.25rem; }
+  .viewer-actions-buttons { width: 100%; }
+  .viewer-actions-buttons .btn { flex: 1 1 auto; }
   .pager-row .btn { width: 100%; }
 }
 
